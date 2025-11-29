@@ -1,0 +1,16 @@
+
+/* بسيط وجميل - RTL */
+:root{--accent:#0a4;--bg:#f7f7f9}
+*{box-sizing:border-box;font-family:Arial, Tahoma, sans-serif}
+body{margin:0;background:var(--bg);color:#222;line-height:1.5}
+header.hero{background:#0b72b9;color:#fff;padding:28px 20px;text-align:center}
+header.hero h1{margin:0 0 8px;font-size:28px}
+header.hero .tagline{opacity:0.95;margin:0 0 12px}
+nav a{color:#fff;margin:0 8px;text-decoration:none;padding:6px 10px;border-radius:6px;background:rgba(255,255,255,0.08)}
+.container{max-width:980px;margin:20px auto;padding:0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
+.card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;padding:10px 16px;background:#0b72b9;color:#fff;text-decoration:none;border-radius:8px}
+.btn.ghost{background:transparent;color:#0b72b9;border:1px solid #0b72b9}
+footer{margin:30px 0;text-align:center;color:#555}

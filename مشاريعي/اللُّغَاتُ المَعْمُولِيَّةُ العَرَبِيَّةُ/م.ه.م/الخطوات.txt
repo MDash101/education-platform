@@ -1,0 +1,2 @@
+cd ""C:\Users\أيــــــــــــــــوب\OneDrive\Desktop\Bhm"
+python BHM.py

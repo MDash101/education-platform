@@ -1,0 +1,20 @@
+{
+  "name": "education-platform",
+  "version": "1.0.0",
+  "description": "University projects platform - static frontend with Node/Express + SQLite backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
